@@ -11,14 +11,10 @@
     "message": "Perfil",
     "description": "Navbar item with label Profile"
   },
-  "item.label.Research": {
+  /*"item.label.Research": {
     "message": "Research",
     "description": "Navbar item with label Research"
-  },
-  "item.label.Career": {
-    "message": "Career",
-    "description": "Navbar item with label Career"
-  },
+  },*/
   "item.label.Contact": {
     "message": "Contact",
     "description": "Navbar item with label Contact"

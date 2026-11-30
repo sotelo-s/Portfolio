@@ -77,11 +77,11 @@ const config = {
                     label: "Profile",
                     to: "/profile",
                 },
-                {
+                /*{
                     position: "left",
                     label: "Research",
                     to: "/research",
-                },
+                },*/
                 {
                     position: "left",
                     label: "Projects",

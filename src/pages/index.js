@@ -29,9 +29,9 @@ function HomepageHeader() {
             </p>
 
             <div className={styles.buttons}>
-              <Link className="button button--primary button--lg" to="/research">
+              {/*<Link className="button button--primary button--lg" to="/research">
                 Explore my research
-              </Link>
+              </Link>*/}
 
               <Link
                 className="button button--outline button--primary button--lg"
@@ -110,7 +110,7 @@ function AboutPreview() {
           <div>
             <Heading as="h2">Explore</Heading>
             <ul>
-              <li><Link to="/research">Research projects</Link></li>
+              {/*<li><Link to="/research">Research projects</Link></li>*/}
               <li><Link to="/profile/education">Education</Link></li>
               <li><Link to="/experience">Experience</Link></li>
               <li><Link to="/contact">Contact</Link></li>
