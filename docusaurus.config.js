@@ -37,7 +37,7 @@ const config = {
     // may want to replace "en" with "zh-Hans".
     i18n: {
         defaultLocale: "en",
-        locales: ["en", "es"],
+        locales: ["en"],
     },
 
     presets: [
